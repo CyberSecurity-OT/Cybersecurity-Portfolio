@@ -49,3 +49,32 @@ ICMP is used for network diagnostics. Monitoring ICMP traffic can help understan
 
 ### Result
 Successful ICMP packet capture and identification.
+## Exercise 2 – TCP Traffic Analysis with Wireshark
+
+### Objective
+Understand how a TCP connection is established.
+
+### Tool
+- Wireshark
+- Windows 11
+
+### Procedure
+1. Captured network traffic.
+2. Applied the display filter: `tcp`.
+3. Selected a TCP packet.
+4. Expanded Transmission Control Protocol.
+5. Examined the TCP Flags field.
+
+### Observations
+Identified the SYN flag in a TCP packet.
+
+### TCP Three-Way Handshake
+1. SYN – Connection request.
+2. SYN-ACK – Server response.
+3. ACK – Connection confirmation.
+
+### Security Knowledge
+Monitoring TCP flags can help identify connection attempts and investigate unusual network activity.
+
+### Result
+Successfully identified TCP flags using Wireshark.

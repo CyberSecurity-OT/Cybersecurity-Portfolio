@@ -78,3 +78,30 @@ Monitoring TCP flags can help identify connection attempts and investigate unusu
 
 ### Result
 Successfully identified TCP flags using Wireshark.
+## Exercise 3 – DNS and UDP Traffic Analysis
+
+### Objective
+Understand DNS resolution and identify UDP traffic using Wireshark.
+
+### Environment
+- Operating system: Windows 11
+- Tool: Wireshark
+
+### Procedure
+1. Captured network traffic.
+2. Applied the UDP display filter.
+3. Identified DNS traffic.
+4. Observed a DNS query for `wpad.home`.
+5. Identified the Standard query and Standard query response.
+6. Examined the DNS Answers field.
+
+### Observations
+- DNS queries request information about domain names.
+- DNS responses provide the requested information.
+- UDP port 53 is commonly used for DNS.
+
+### Security Knowledge
+WPAD can introduce security risks if proxy discovery is not properly configured and protected.
+
+### Result
+Successfully identified and examined DNS traffic using Wireshark.
